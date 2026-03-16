@@ -3,6 +3,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivam-garg-811192173/)
 [![Microsoft](https://img.shields.io/badge/-Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](https://www.microsoft.com/)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivam.garg1998@gmail.com)
 [![Walmart](https://img.shields.io/badge/-Walmart-FFC220?style=for-the-badge&logo=walmart&logoColor=black)](https://www.walmart.com/)
 
 ---
@@ -44,8 +45,8 @@ I am a Senior Software Engineer and AI Researcher specialized in **Generative AI
 
 ## ðŸ“Š Neural Vital Signs
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=hNKallM0ntor&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hNKallM0ntor&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shivamgarg0122&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamgarg0122&layout=compact&theme=tokyonight&hide_border=true" height="150" />
 </p>
 
 ---
